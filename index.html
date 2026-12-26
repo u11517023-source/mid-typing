@@ -108,7 +108,7 @@ h1 .highlight{display:block;color:#7e9ed1;margin-top:8px}
 .section-kicker{font-size:11px;color:#a1a3bd;font-weight:900;letter-spacing:.2em}
 h2{margin:9px 0 8px;font-size:clamp(27px,3vw,38px);letter-spacing:-.03em}
 .section-desc{color:var(--muted);margin:0;font-size:14px;line-height:1.8}
-.levels{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.levels{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
 .level-card{position:relative;min-height:255px;background:rgba(255,255,255,.85);border:1px solid white;border-radius:25px;padding:22px 19px 20px;box-shadow:0 10px 30px rgba(111,120,173,.08);overflow:hidden;transition:transform .2s,box-shadow .2s}
 .level-card:hover{transform:translateY(-5px);box-shadow:0 17px 35px rgba(111,120,173,.14)}
 .level-card:after{content:"";position:absolute;width:100px;height:100px;right:-36px;top:-37px;border-radius:50%;opacity:.55;pointer-events:none}
@@ -207,7 +207,7 @@ h2{margin:9px 0 8px;font-size:clamp(27px,3vw,38px);letter-spacing:-.03em}
 .level-card .lock-label{position:absolute;top:15px;right:14px;z-index:2;padding:7px 9px;border:1px solid rgba(115,122,157,.16);border-radius:999px;background:rgba(255,255,255,.92);color:#8589a6;font-size:10px;font-weight:900;letter-spacing:.02em}
 .level-link:disabled{color:#8e91a9;cursor:not-allowed;opacity:1}
 .unlock-note{margin:18px 0 0;text-align:center;font-size:12px;color:#9297b3;line-height:1.7}
-@media(max-width:900px){.hero{grid-template-columns:1fr;padding-bottom:25px}.hero-copy{text-align:center}.subtitle{margin-left:auto;margin-right:auto}.hero-actions{justify-content:center}.art{min-height:400px;width:min(100%,480px)}.levels{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:900px){.hero{grid-template-columns:1fr;padding-bottom:25px}.hero-copy{text-align:center}.subtitle{margin-left:auto;margin-right:auto}.hero-actions{justify-content:center}.art{min-height:400px;width:min(100%,480px)}.levels{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-width:540px){.sublevel-tracker{gap:5px}.sublevel-step{padding:9px 7px;gap:6px;border-radius:12px;align-items:flex-start}.sublevel-step .step-number{width:25px;height:25px;flex-basis:25px;border-radius:8px;font-size:11px}.sublevel-step strong{font-size:10px}.sublevel-step small{font-size:9px}.topbar,.wrap{width:calc(100% - 24px)}.topbar{min-height:66px}.top-note{display:none}.brand{font-size:13px}.sound-toggle{padding:9px 10px}.hero{border-radius:27px;padding:28px 18px 12px;margin-bottom:44px;min-height:auto}h1{font-size:clamp(36px,11vw,50px)}.subtitle{font-size:13px}.art{min-height:310px;transform:scale(.82);transform-origin:top center;margin-bottom:-48px}.earth{width:145px;height:145px;left:30%;top:32%}.ring-planet{width:105px;height:105px;left:2%;top:6%}.ring-planet:after{width:135px;height:36px;left:-18px;top:35px;border-width:8px}.moon{transform:scale(.82) rotate(17deg);transform-origin:top right;right:-2%;top:4%}.ufo{transform:scale(.8) rotate(-8deg);transform-origin:top right;right:-2%;top:38%}.rocket{transform:scale(.78) rotate(29deg);transform-origin:bottom left;left:1%;bottom:0}.astronaut{transform:scale(.8) rotate(5deg);transform-origin:bottom right;right:0;bottom:0}.levels{gap:10px}.level-card{padding:17px 14px;min-height:246px;border-radius:19px}.level-card h3{font-size:15px}.level-card p{font-size:11px}.game-shell{padding:15px;border-radius:23px}.game-board{padding:14px}.stats{gap:7px}.stat{padding:12px 10px;border-radius:14px}.stat-value{font-size:20px}.stat-label{font-size:10px}.key-row{gap:3px}.key{height:34px;border-radius:7px;font-size:11px}.keyboard{gap:5px}.fall-board{height:370px}.prompt-text{font-size:24px}.article-prompt{font-size:14px;padding:15px}.game-controls{width:100%}.game-controls button{flex:1}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation:none!important;transition:none!important}}
 </style>
@@ -223,8 +223,8 @@ h2{margin:9px 0 8px;font-size:clamp(27px,3vw,38px);letter-spacing:-.03em}
     <div class="hero-copy">
       <div class="eyebrow">YOUR SPACE TYPING ADVENTURE</div>
       <h1 id="main-title">準備好出發了嗎？<span class="highlight">星際英打任務</span></h1>
-      <p class="subtitle">戴上太空帽，跟著字母一起探索宇宙！從基準鍵練習開始，一步步解鎖單字、句子與更多打字挑戰。</p>
-      <div class="hero-actions"><button class="start-button" id="startButton" type="button"><span>遊戲開始</span><span class="button-arrow" aria-hidden="true">↗</span></button><span class="tiny-note">4 個階段・慢慢練習・勇敢升級</span></div>
+      <p class="subtitle">戴上太空帽，跟著字母一起探索宇宙！從基準鍵練習開始，一步步解鎖連接詞、單字、短句與文章挑戰。</p>
+      <div class="hero-actions"><button class="start-button" id="startButton" type="button"><span>遊戲開始</span><span class="button-arrow" aria-hidden="true">↗</span></button><span class="tiny-note">6個階段・慢慢練習・勇敢升級</span></div>
     </div>
     <div class="art" role="img" aria-label="粉彩風格的星球、火箭、飛碟與太空人插畫">
       <span class="star s1">✦</span><span class="star s2">✳</span><span class="star s3">✦</span><span class="star s4">✳</span><span class="star s5">✳</span>
@@ -239,12 +239,14 @@ h2{margin:9px 0 8px;font-size:clamp(27px,3vw,38px);letter-spacing:-.03em}
   </section>
 
   <section class="section" id="levels" aria-labelledby="levels-title">
-    <div class="section-head"><div class="section-kicker">MISSION SELECT</div><h2 id="levels-title">選擇你的探索關卡</h2><p class="section-desc">完成前一關才能解鎖下一關。</p></div>
+    <div class="section-head"><div class="section-kicker">MISSION SELECT</div><h2 id="levels-title">選擇你的探索關卡</h2><p class="section-desc">完成前一關才能解鎖下一關，從字母一路練習到完整文章。</p></div>
     <div class="levels">
       <article class="level-card" data-level-card="1"><div class="level-number">01</div><h3>鍵盤新手星</h3><p>依序挑戰基準行、上排與下排三個小關，每關都要累積正確輸入。</p><button class="level-link" data-level="1" type="button">進入關卡 <span>→</span></button></article>
       <article class="level-card locked" data-level-card="2"><span class="lock-label hidden" data-lock-label>🔒 尚未解鎖</span><div class="level-number">02</div><h3>字母流星雨</h3><p>按下正確的字母，消除落下的流星，訓練反應速度。</p><button class="level-link" data-level="2" type="button" disabled>🔒 尚未解鎖</button></article>
-      <article class="level-card locked" data-level-card="3"><span class="lock-label hidden" data-lock-label>🔒 尚未解鎖</span><div class="level-number">03</div><h3>單字探索站</h3><p>從大量英文單字與短句中，每次隨機挑戰 7 題，不會重複。</p><button class="level-link" data-level="3" type="button" disabled>🔒 尚未解鎖</button></article>
-      <article class="level-card locked" data-level-card="4"><span class="lock-label hidden" data-lock-label>🔒 尚未解鎖</span><div class="level-number">04</div><h3>深空文字任務</h3><p>挑戰完整英文段落，練習連貫輸入與正確率。</p><button class="level-link" data-level="4" type="button" disabled>🔒 尚未解鎖</button></article>
+      <article class="level-card locked" data-level-card="3"><span class="lock-label hidden" data-lock-label>🔒 尚未解鎖</span><div class="level-number">03</div><h3>連接詞探索站</h3><p>練習常見英文連接詞，每次隨機挑戰 7 題。</p><button class="level-link" data-level="3" type="button" disabled>🔒 尚未解鎖</button></article>
+      <article class="level-card locked" data-level-card="4"><span class="lock-label hidden" data-lock-label>🔒 尚未解鎖</span><div class="level-number">04</div><h3>單字探索站</h3><p>練習生活與太空主題英文單字，每次隨機挑戰 7 題。</p><button class="level-link" data-level="4" type="button" disabled>🔒 尚未解鎖</button></article>
+      <article class="level-card locked" data-level-card="5"><span class="lock-label hidden" data-lock-label>🔒 尚未解鎖</span><div class="level-number">05</div><h3>短句練習站</h3><p>從簡單英文短句開始，練習空格、標點與完整輸入。</p><button class="level-link" data-level="5" type="button" disabled>🔒 尚未解鎖</button></article>
+      <article class="level-card locked" data-level-card="6"><span class="lock-label hidden" data-lock-label>🔒 尚未解鎖</span><div class="level-number">06</div><h3>深空文字任務</h3><p>挑戰三篇不同版本的英文文章，練習連貫輸入與正確率。</p><button class="level-link" data-level="6" type="button" disabled>🔒 尚未解鎖</button></article>
     </div>
     <p class="unlock-note" id="unlockNote">🔐 目前已開放第 1 關。完成任務即可解鎖下一關；解鎖進度會保存在這台裝置的瀏覽器中。</p>
   </section>
@@ -289,23 +291,35 @@ h2{margin:9px 0 8px;font-size:clamp(27px,3vw,38px);letter-spacing:-.03em}
       <div class="notice" id="level2Notice">準備好了嗎？流星即將出現！</div>
     </section>
 
-    <!-- 第三關：單字與短句 -->
+    <!-- 第三關：英文連接詞 -->
     <section class="game-board hidden" id="level3Panel">
-      <div class="board-tag">DAILY WORDS & SHORT PHRASES</div>
-      <div class="input-area"><div class="prompt-label" id="wordTaskLabel">任務 1 / 7 · 單字練習</div><div class="prompt-text" id="wordPrompt">planet</div><form id="wordForm"><input class="typing-input" id="wordInput" type="text" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="在這裡輸入英文，再按 Enter" aria-label="輸入英文單字或短句"><div class="game-actions"><button class="primary-button" type="submit">確認答案 ↗</button><button class="secondary-button" id="wordHintButton" type="button">顯示提示</button></div></form><div class="notice" id="level3Notice">大小寫不影響判定，請注意字母與標點。</div><div class="prompt-meta"><span id="wordHintText">提示：我們居住的星球</span><span>答對後會自動進入下一題</span></div></div>
+      <div class="board-tag">ENGLISH CONNECTORS · 連接詞練習</div>
+      <div class="input-area"><div class="prompt-label" id="wordTaskLabel">任務 1 / 7 · 連接詞練習</div><div class="prompt-text" id="wordPrompt">planet</div><form id="wordForm"><input class="typing-input" id="wordInput" type="text" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="在這裡輸入英文，再按 Enter" aria-label="輸入英文連接詞"><div class="game-actions"><button class="primary-button" id="wordConfirmButton" type="button">確認答案 ↗</button><button class="secondary-button" id="wordHintButton" type="button">顯示提示</button></div></form><div class="notice" id="level3Notice">大小寫不影響判定，請輸入正確的英文連接詞。</div><div class="prompt-meta"><span id="wordHintText">提示：我們居住的星球</span><span>答對後會自動進入下一題</span></div></div>
     </section>
 
-    <!-- 第四關：完整文章 -->
+    <!-- 第四關：英文單字 -->
     <section class="game-board hidden" id="level4Panel">
+      <div class="board-tag">DAILY WORDS · 單字練習</div>
+      <div class="input-area"><div class="prompt-label" id="word4TaskLabel">任務 1 / 7 · 單字練習</div><div class="prompt-text" id="word4Prompt">planet</div><form id="word4Form"><input class="typing-input" id="word4Input" type="text" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="在這裡輸入英文單字，再按 Enter" aria-label="輸入英文單字"><div class="game-actions"><button class="primary-button" id="word4ConfirmButton" type="button">確認答案 ↗</button><button class="secondary-button" id="word4HintButton" type="button">顯示提示</button></div></form><div class="notice" id="level4Notice">大小寫不影響判定，請輸入正確的英文單字。</div><div class="prompt-meta"><span id="word4HintText">提示已隱藏，試著自己完成！</span><span>答對後會自動進入下一題</span></div></div>
+    </section>
+
+    <!-- 第五關：短句練習 -->
+    <section class="game-board hidden" id="level5Panel">
+      <div class="board-tag">SHORT SENTENCE · 短句練習</div>
+      <div class="input-area"><div class="prompt-label" id="sentenceTaskLabel">任務 1 / 7 · 短句練習</div><div class="prompt-text" id="sentencePrompt">I like music.</div><form id="sentenceForm"><input class="typing-input" id="sentenceInput" type="text" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="在這裡輸入完整英文短句，再按 Enter" aria-label="輸入英文短句"><div class="game-actions"><button class="primary-button" id="sentenceConfirmButton" type="button">確認答案 ↗</button><button class="secondary-button" id="sentenceHintButton" type="button">顯示提示</button></div></form><div class="notice" id="level5Notice">請留意空格、大小寫與標點符號。</div><div class="article-prompt hidden" id="sentenceDiff" aria-live="polite"></div><div class="prompt-meta"><span id="sentenceHintText">提示已隱藏，試著自己完成！</span><span>答對後會自動進入下一題</span></div></div>
+    </section>
+
+    <!-- 第六關：完整文章 -->
+    <section class="game-board hidden" id="level6Panel">
       <div class="board-tag">DEEP SPACE · PARAGRAPH CHALLENGE</div>
-      <div class="input-area"><div class="prompt-label">完整英文段落 · 請照著文字輸入</div><div class="article-prompt" id="articlePrompt" aria-label="需要輸入的英文文章"></div><textarea class="typing-input article-input" id="articleInput" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="從這裡開始輸入上面的文章……" aria-label="輸入完整英文文章"></textarea><div class="prompt-meta"><span id="articleProgress">已輸入 0 個字元</span><span id="articleAccuracy">即時正確率 100%</span></div><div class="notice" id="level4Notice">可以使用 Backspace 修正錯字；完成整段文章即可過關。</div></div>
+      <div class="input-area"><div class="prompt-label">完整英文文章 · 隨機抽選一篇，請照著文字輸入</div><div class="article-prompt" id="articlePrompt" aria-label="需要輸入的英文文章"></div><textarea class="typing-input article-input" id="articleInput" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="從這裡開始輸入上面的文章……" aria-label="輸入完整英文文章"></textarea><div class="prompt-meta"><span id="articleProgress">已輸入 0 個字元</span><span id="articleAccuracy">即時正確率 100%</span></div><div class="notice" id="level6Notice">可以使用 Backspace 修正錯字；完成整段文章即可過關。</div></div>
     </section>
 
     <!-- 遊戲結果 -->
     <section class="feedback-panel hidden" id="resultPanel">
       <div class="feedback-emoji" id="resultEmoji">🌟</div><h3 id="resultTitle">任務完成！</h3><p id="resultText">你完成了這次太空任務。</p><div class="feedback-buttons"><button class="primary-button" id="resultPrimary" type="button">前往下一關 →</button><button class="secondary-button" id="resultSecondary" type="button">返回關卡選單</button></div>
     </section>
-    <p class="mini-note" id="keyboardNote">小提示：請使用電腦鍵盤操作。第三、四關可以在輸入框內打字。</p>
+    <p class="mini-note" id="keyboardNote">小提示：請使用電腦鍵盤操作。第三至五關請在輸入框內打字，第六關挑戰完整文章。</p>
   </section>
   <footer class="footer-small">STAR TYPING LAB · LEARN AT YOUR OWN PACE</footer>
 </main>
@@ -318,20 +332,22 @@ h2{margin:9px 0 8px;font-size:clamp(27px,3vw,38px);letter-spacing:-.03em}
   const $$ = (selector) => [...document.querySelectorAll(selector)];
   const homeView = $('#homeView');
   const gameView = $('#gameView');
-  const panels = {1: $('#level1Panel'), 2: $('#level2Panel'), 3: $('#level3Panel'), 4: $('#level4Panel')};
-  const GAME_NAMES = {1:'鍵盤新手星',2:'字母流星雨',3:'單字探索站',4:'深空文字任務'};
+  const panels = {1: $('#level1Panel'), 2: $('#level2Panel'), 3: $('#level3Panel'), 4: $('#level4Panel'), 5: $('#level5Panel'), 6: $('#level6Panel')};
+  const GAME_NAMES = {1:'鍵盤新手星',2:'字母流星雨',3:'連接詞探索站',4:'單字探索站',5:'短句練習站',6:'深空文字任務'};
   const GAME_DESCRIPTIONS = {
     1:'依序完成基準行、上排字母、下排字母三個小關。每個小關需正確輸入 30 次，錯誤超過 5 次就必須重來。',
     2:'按下畫面中正在掉落的字母；速度會逐漸提升。',
-    3:'從大型題庫隨機抽出 7 題單字、短語與短句；大小寫不影響答案判定。',
-    4:'輸入完整英文段落，觀察自己的輸入進度與正確率。'
+    3:'練習常見英文連接詞，隨機挑戰 7 題。',
+    4:'練習生活與太空主題英文單字，隨機挑戰 7 題。',
+    5:'從簡單英文短句開始，練習空格、標點與完整輸入。',
+    6:'從三篇不同版本的英文文章中隨機挑戰一篇。'
   };
   let currentLevel = 0;
   const UNLOCK_STORAGE_KEY = 'starTypingUnlockedLevel_v1';
   let highestUnlockedLevel = 1;
   try {
     const storedUnlock = Number(localStorage.getItem(UNLOCK_STORAGE_KEY));
-    if (Number.isInteger(storedUnlock) && storedUnlock >= 1 && storedUnlock <= 4) highestUnlockedLevel = storedUnlock;
+    if (Number.isInteger(storedUnlock) && storedUnlock >= 1 && storedUnlock <= 6) highestUnlockedLevel = storedUnlock;
   } catch (error) { /* 無法使用本機儲存時，仍可正常玩遊戲 */ }
   let soundOn = true;
   let audioContext = null;
@@ -354,7 +370,15 @@ h2{margin:9px 0 8px;font-size:clamp(27px,3vw,38px);letter-spacing:-.03em}
   let level3Index = 0;
   let wordTasks = [];
   let wordHintShown = false;
-  let level4Target = 'The universe is full of stars, planets, and amazing places to explore. Every time we learn something new, our world becomes a little bigger. Keep your eyes on the stars, stay curious, and enjoy the journey.';
+  const articleBank = [
+    'The universe is full of stars, planets, and amazing places to explore. Every time we learn something new, our world becomes a little bigger. Keep your eyes on the stars, stay curious, and enjoy the journey.',
+    'Mia looks up at the night sky and sees thousands of stars. She dreams of becoming an astronaut and traveling to the moon. One day, she will explore new worlds, learn about space, and share her discoveries with her friends.',
+    'Our planet is a beautiful home. The oceans, forests, and animals make Earth special. We can protect our world by saving water, planting trees, and keeping the environment clean. Small actions can make a big difference.'
+  ];
+  let level6Target = articleBank[0];
+  let sentenceTasks = [];
+  let level4Index = 0;
+  let sentenceHintShown = false;
   const homeRow = ['a','s','d','f','g','h','j','k','l',';'];
   const topRow = ['q','w','e','r','t','y','u','i','o','p'];
   const bottomRow = ['z','x','c','v','b','n','m'];
@@ -463,8 +487,26 @@ h2{margin:9px 0 8px;font-size:clamp(27px,3vw,38px);letter-spacing:-.03em}
     {text:'Every star tells a story.',kind:'短句練習',hint:'每顆星星都有一個故事。'}
   ];
 
+  const connectorBank = [
+    {text:'and',kind:'連接詞練習',hint:'和、而且'},
+    {text:'but',kind:'連接詞練習',hint:'但是'},
+    {text:'or',kind:'連接詞練習',hint:'或者'},
+    {text:'because',kind:'連接詞練習',hint:'因為'},
+    {text:'so',kind:'連接詞練習',hint:'所以'},
+    {text:'if',kind:'連接詞練習',hint:'如果'},
+    {text:'when',kind:'連接詞練習',hint:'當……的時候'},
+    {text:'before',kind:'連接詞練習',hint:'在……之前'},
+    {text:'after',kind:'連接詞練習',hint:'在……之後'},
+    {text:'although',kind:'連接詞練習',hint:'雖然'},
+    {text:'while',kind:'連接詞練習',hint:'當……時；然而'},
+    {text:'then',kind:'連接詞練習',hint:'然後'}
+  ];
+  const sentenceBank = [{text:'I like music.',kind:'短句練習',hint:'我喜歡音樂。'}, ...wordBank.filter(task => task.kind === '短句練習')];
+  const vocabularyBank = wordBank.filter(task => task.kind === '單字練習');
+  const connectorTasks = connectorBank;
+
   function pickWordTasks(count = WORD_TASK_COUNT) {
-    const pool = [...wordBank];
+    const pool = [...connectorTasks];
     for (let i = pool.length - 1; i > 0; i--) {
       const j = Math.floor(Math.random() * (i + 1));
       [pool[i], pool[j]] = [pool[j], pool[i]];
@@ -517,8 +559,8 @@ h2{margin:9px 0 8px;font-size:clamp(27px,3vw,38px);letter-spacing:-.03em}
     });
     const note = $('#unlockNote');
     if (note) {
-      note.textContent = highestUnlockedLevel >= 4
-        ? '🌟 四個關卡全部解鎖！你已經成為星際英打探索家。解鎖進度保存在這台裝置的瀏覽器中。'
+      note.textContent = highestUnlockedLevel >= 6
+        ? '🌟 六個關卡全部解鎖！你已經成為星際英打探索家。解鎖進度保存在這台裝置的瀏覽器中。'
         : highestUnlockedLevel === 1
           ? '🔐 目前僅開放第 1 關。完成第 1 關後會解鎖第 2 關；解鎖進度會保存在這台裝置的瀏覽器中。'
           : `🔐 目前已開放第 1～${highestUnlockedLevel} 關。完成第 ${highestUnlockedLevel} 關即可解鎖第 ${highestUnlockedLevel + 1} 關；解鎖進度會保存在這台裝置的瀏覽器中。`;
@@ -526,7 +568,7 @@ h2{margin:9px 0 8px;font-size:clamp(27px,3vw,38px);letter-spacing:-.03em}
   }
 
   function unlockLevel(level) {
-    if (level <= highestUnlockedLevel || level > 4) return;
+    if (level <= highestUnlockedLevel || level > 6) return;
     highestUnlockedLevel = level;
     try { localStorage.setItem(UNLOCK_STORAGE_KEY, String(highestUnlockedLevel)); }
     catch (error) { /* 瀏覽器不允許本機儲存時，當前分頁仍會保留進度 */ }
@@ -585,7 +627,7 @@ h2{margin:9px 0 8px;font-size:clamp(27px,3vw,38px);letter-spacing:-.03em}
     $('#gameLevelPill').textContent = `LEVEL 0${level}`;
     $('#gameTitle').textContent = GAME_NAMES[level];
     $('#gameDescription').textContent = GAME_DESCRIPTIONS[level];
-    $('#keyboardNote').textContent = level <= 2 ? '小提示：請使用實體鍵盤操作。你可以隨時回到關卡選單。' : '小提示：在輸入框內打字；答案不區分英文字母大小寫。';
+    $('#keyboardNote').textContent = level <= 2 ? '小提示：請使用實體鍵盤操作。你可以隨時回到關卡選單。' : '小提示：第三至五關請在輸入框內打字；第六關請照著文章完整輸入。';
 
     if (clockTimer) clearInterval(clockTimer);
     clockTimer = setInterval(updateTimeStat, 500);
@@ -594,6 +636,8 @@ h2{margin:9px 0 8px;font-size:clamp(27px,3vw,38px);letter-spacing:-.03em}
     if (level === 2) setupLevel2();
     if (level === 3) setupLevel3();
     if (level === 4) setupLevel4();
+    if (level === 5) setupLevel5();
+    if (level === 6) setupLevel6();
 
     updateStats();
     window.scrollTo({top:0,behavior:'smooth'});
@@ -604,7 +648,9 @@ h2{margin:9px 0 8px;font-size:clamp(27px,3vw,38px);letter-spacing:-.03em}
       1:['本小關進度','正確輸入','錯誤次數 / 5'],
       2:['消除進度','已消除','漏掉字母'],
       3:['題目進度','答對題數','輸入錯誤'],
-      4:['文章進度','打字速度','正確率']
+      4:['題目進度','答對題數','輸入錯誤'],
+      5:['題目進度','答對題數','輸入錯誤'],
+      6:['文章進度','打字速度','正確率']
     }[currentLevel] || ['進度','正確輸入','正確率'];
 
     $('#stat1Label').textContent = labels[0];
@@ -623,10 +669,15 @@ h2{margin:9px 0 8px;font-size:clamp(27px,3vw,38px);letter-spacing:-.03em}
       $('#stat1Value').textContent = `${level3Index} / ${WORD_TASK_COUNT}`;
       $('#stat2Value').textContent = level3Index;
       $('#stat3Value').textContent = mistakes;
-    } else if (currentLevel === 4) {
+    } else if (currentLevel === 4 || currentLevel === 5) {
+      const practiceIndex = currentLevel === 4 ? word4Index : level4Index;
+      $('#stat1Value').textContent = `${practiceIndex} / ${WORD_TASK_COUNT}`;
+      $('#stat2Value').textContent = practiceIndex;
+      $('#stat3Value').textContent = mistakes;
+    } else if (currentLevel === 6) {
       const typed = $('#articleInput').value.length;
       const elapsedMin = Math.max((Date.now()-clockStartedAt)/60000, 1/60);
-      $('#stat1Value').textContent = `${Math.min(typed,level4Target.length)} / ${level4Target.length}`;
+      $('#stat1Value').textContent = `${Math.min(typed,level6Target.length)} / ${level6Target.length}`;
       $('#stat2Value').textContent = `${Math.round((typed/5)/elapsedMin)} WPM`;
       $('#stat3Value').textContent = $('#articleAccuracy').textContent.replace('即時正確率 ','');
     }
@@ -639,7 +690,7 @@ h2{margin:9px 0 8px;font-size:clamp(27px,3vw,38px);letter-spacing:-.03em}
 
   function updateTimeStat() {
     if (gameEnded || !currentLevel) return;
-    if (currentLevel === 4) updateArticleMetrics();
+    if (currentLevel === 6) updateArticleMetrics();
     updateStats();
   }
 
@@ -897,22 +948,31 @@ h2{margin:9px 0 8px;font-size:clamp(27px,3vw,38px);letter-spacing:-.03em}
     $('#wordHintButton').textContent = wordHintShown ? '隱藏提示' : '顯示提示';
   });
 
-  $('#wordForm').addEventListener('submit',(event)=>{
-    event.preventDefault();
-    if (gameEnded || currentLevel !== 3) return;
-
+  function submitWordAnswer() {
+    if (gameEnded || currentLevel !== 3) {
+      $('#level3Notice').textContent = '請先從關卡選單重新進入第三關，再提交答案。';
+      $('#level3Notice').className = 'notice';
+      return;
+    }
     const task = wordTasks[level3Index];
+    if (!task) return;
+
     const answer = $('#wordInput').value.trim().replace(/\s+/g,' ').toLowerCase();
     const expected = task.text.trim().replace(/\s+/g,' ').toLowerCase();
+    if (!answer) {
+      $('#level3Notice').textContent = '先輸入上方顯示的英文，再按確認答案喔！';
+      $('#level3Notice').className = 'notice bad';
+      $('#wordInput').focus();
+      return;
+    }
 
     if (answer === expected) {
       correct++;
       level3Index++;
       playTone('good');
-
       if (level3Index >= wordTasks.length) {
         updateStats();
-        finishLevel(true, '🌙', '單字探索完成！', `你完成了本輪隨機抽出的 ${WORD_TASK_COUNT} 題！題庫共有 ${wordBank.length} 種單字、短語與短句，現在可以挑戰完整文章囉！`);
+        finishLevel(true, '🌙', '連接詞挑戰完成！', `你完成了 ${WORD_TASK_COUNT} 個英文連接詞！接下來進入單字探索站。`);
       } else {
         $('#level3Notice').textContent = '答對了！下一個任務準備出發。';
         $('#level3Notice').className = 'notice good';
@@ -921,16 +981,224 @@ h2{margin:9px 0 8px;font-size:clamp(27px,3vw,38px);letter-spacing:-.03em}
     } else {
       mistakes++;
       playTone('bad');
-      $('#level3Notice').textContent = '差一點點！再檢查一次字母順序與標點符號。';
+      $('#level3Notice').textContent = `答案不太一樣，再試一次！目前題目是「${task.text}」，請確認字母順序。`;
       $('#level3Notice').className = 'notice bad';
       updateStats();
+      $('#wordInput').focus();
+    }
+  }
+  $('#wordConfirmButton').addEventListener('click', submitWordAnswer);
+  $('#wordInput').addEventListener('keydown', event => {
+    if (event.key === 'Enter') {
+      event.preventDefault();
+      submitWordAnswer();
     }
   });
+  $('#wordForm').addEventListener('submit', event => event.preventDefault());
 
   function setupLevel4() {
-    $('#articleInput').value = '';
-    $('#level4Notice').textContent = '可以使用 Backspace 修正錯字；完成整段文章即可過關。';
+    word4Tasks = [...vocabularyBank];
+    for (let i = word4Tasks.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1));
+      [word4Tasks[i], word4Tasks[j]] = [word4Tasks[j], word4Tasks[i]];
+    }
+    word4Tasks = word4Tasks.slice(0, WORD_TASK_COUNT);
+    word4Index = 0;
+    word4HintShown = false;
+    $('#word4Input').value = '';
+    $('#level4Notice').textContent = '大小寫不影響判定，請輸入正確的英文單字。';
     $('#level4Notice').className = 'notice';
+    renderWord4Task();
+    setTimeout(()=>$('#word4Input').focus({preventScroll:true}),100);
+  }
+
+  function renderWord4Task() {
+    const task = word4Tasks[word4Index];
+    if (!task) return;
+    $('#word4TaskLabel').textContent = `任務 ${word4Index + 1} / ${WORD_TASK_COUNT} · 單字練習`;
+    $('#word4Prompt').textContent = task.text;
+    $('#word4Input').value = '';
+    $('#word4HintText').textContent = word4HintShown ? `提示：${task.hint}` : '提示已隱藏，試著自己完成！';
+    $('#word4HintButton').textContent = word4HintShown ? '隱藏提示' : '顯示提示';
+    updateStats();
+  }
+
+  $('#word4HintButton').addEventListener('click', () => {
+    word4HintShown = !word4HintShown;
+    const task = word4Tasks[word4Index];
+    if (!task) return;
+    $('#word4HintText').textContent = word4HintShown ? `提示：${task.hint}` : '提示已隱藏，試著自己完成！';
+    $('#word4HintButton').textContent = word4HintShown ? '隱藏提示' : '顯示提示';
+  });
+
+  function submitWord4Answer() {
+    if (gameEnded || currentLevel !== 4) return;
+    const task = word4Tasks[word4Index];
+    if (!task) return;
+    const answer = $('#word4Input').value.trim().toLowerCase();
+    if (!answer) {
+      $('#level4Notice').textContent = '請先輸入上方顯示的英文單字！';
+      $('#level4Notice').className = 'notice bad';
+      $('#word4Input').focus();
+      return;
+    }
+    if (answer === task.text.toLowerCase()) {
+      correct++; word4Index++; playTone('good');
+      if (word4Index >= word4Tasks.length) {
+        updateStats();
+        finishLevel(true, '🌟', '單字挑戰完成！', `你成功完成 ${WORD_TASK_COUNT} 個英文單字！接下來挑戰英文短句。`);
+      } else {
+        $('#level4Notice').textContent = '答對了！下一個單字準備出發。';
+        $('#level4Notice').className = 'notice good';
+        renderWord4Task();
+      }
+    } else {
+      mistakes++; playTone('bad');
+      $('#level4Notice').textContent = '再試一次！請檢查英文字母順序。';
+      $('#level4Notice').className = 'notice bad';
+      updateStats(); $('#word4Input').focus();
+    }
+  }
+  $('#word4ConfirmButton').addEventListener('click', submitWord4Answer);
+  $('#word4Input').addEventListener('keydown', event => {
+    if (event.key === 'Enter') { event.preventDefault(); submitWord4Answer(); }
+  });
+  $('#word4Form').addEventListener('submit', event => event.preventDefault());
+
+  let word4Tasks = [];
+  let word4Index = 0;
+  let word4HintShown = false;
+
+  function renderSentenceTask() {
+    const task = sentenceTasks[level4Index];
+    if (!task) return;
+    $('#sentenceTaskLabel').textContent = `任務 ${level4Index + 1} / ${WORD_TASK_COUNT} · 短句練習`;
+    $('#sentencePrompt').textContent = task.text;
+    $('#sentenceInput').value = '';
+    $('#sentenceHintText').textContent = sentenceHintShown ? `提示：${task.hint}` : '提示已隱藏，試著自己完成！';
+    $('#sentenceHintButton').textContent = sentenceHintShown ? '隱藏提示' : '顯示提示';
+    renderSentenceDiff();
+  }
+
+  function renderSentenceDiff() {
+    const panel = $('#sentenceDiff');
+    if (!sentenceHintShown || !sentenceTasks[level4Index]) {
+      panel.classList.add('hidden');
+      panel.innerHTML = '';
+      return;
+    }
+    const expected = sentenceTasks[level4Index].text;
+    const typed = $('#sentenceInput').value;
+    panel.classList.remove('hidden');
+    panel.innerHTML = '';
+    const legend = document.createElement('div');
+    legend.style.cssText = 'font-size:11px;margin-bottom:8px;color:#9298ae';
+    legend.textContent = '綠色＝正確　粉紅色＝錯誤　灰色＝尚未輸入';
+    panel.appendChild(legend);
+    const line = document.createElement('div');
+    line.style.whiteSpace = 'pre-wrap';
+    for (let i = 0; i < Math.max(expected.length, typed.length); i++) {
+      const span = document.createElement('span');
+      if (i >= expected.length) {
+        span.textContent = typed[i];
+        span.className = 'wrong-char';
+        span.title = '多輸入的字元';
+      } else {
+        span.textContent = expected[i];
+        if (i >= typed.length) {
+          span.style.color = '#a0a5b8';
+          span.title = '尚未輸入';
+        } else if (typed[i].toLowerCase() === expected[i].toLowerCase()) {
+          span.className = 'matched';
+          span.title = '正確';
+        } else {
+          span.className = 'wrong-char';
+          span.title = `這裡應該是「${expected[i]}」`;
+        }
+      }
+      line.appendChild(span);
+    }
+    panel.appendChild(line);
+  }
+
+  $('#sentenceInput').addEventListener('input', renderSentenceDiff);
+
+  function setupLevel5() {
+    sentenceTasks = [...sentenceBank];
+    for (let i = sentenceTasks.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1));
+      [sentenceTasks[i], sentenceTasks[j]] = [sentenceTasks[j], sentenceTasks[i]];
+    }
+    sentenceTasks = sentenceTasks.slice(0, WORD_TASK_COUNT);
+    level4Index = 0;
+    sentenceHintShown = false;
+    $('#sentenceDiff').classList.add('hidden');
+    $('#sentenceDiff').innerHTML = '';
+    $('#sentenceInput').value = '';
+    $('#level5Notice').textContent = '請留意空格、大小寫與標點符號。';
+    $('#level5Notice').className = 'notice';
+    renderSentenceTask();
+    setTimeout(()=>$('#sentenceInput').focus({preventScroll:true}),100);
+  }
+
+  $('#sentenceHintButton').addEventListener('click', () => {
+    sentenceHintShown = !sentenceHintShown;
+    const task = sentenceTasks[level4Index];
+    if (!task) return;
+    $('#sentenceHintText').textContent = sentenceHintShown ? `提示：${task.hint}` : '提示已隱藏，試著自己完成！';
+    $('#sentenceHintButton').textContent = sentenceHintShown ? '隱藏提示' : '顯示提示';
+    renderSentenceDiff();
+  });
+
+  function submitSentenceAnswer(event) {
+    if (event) event.preventDefault();
+    if (gameEnded || currentLevel !== 5) return;
+    const task = sentenceTasks[level4Index];
+    if (!task) {
+      $('#level5Notice').textContent = '題目尚未載入，請按「重新開始」再試一次。';
+      $('#level5Notice').className = 'notice bad';
+      return;
+    }
+    const answer = $('#sentenceInput').value.trim().replace(/\s+/g,' ').toLowerCase();
+    const expected = task.text.trim().replace(/\s+/g,' ').toLowerCase();
+    if (answer === expected) {
+      correct++;
+      level4Index++;
+      playTone('good');
+      if (level4Index >= sentenceTasks.length) {
+        updateStats();
+        finishLevel(true, '✨', '短句練習完成！', `你成功完成 ${WORD_TASK_COUNT} 句英文短句！接下來挑戰完整文章，成為真正的星際打字高手。`);
+      } else {
+        $('#level5Notice').textContent = '答對了！下一句準備出發。';
+        $('#level5Notice').className = 'notice good';
+        renderSentenceTask();
+        updateStats();
+      }
+    } else {
+      mistakes++;
+      playTone('bad');
+      $('#level5Notice').textContent = '再試一次！下方已標出錯字、漏字或多打的字元。';
+      $('#level5Notice').className = 'notice bad';
+      sentenceHintShown = true;
+      $('#sentenceHintText').textContent = `提示：${task.hint}`;
+      $('#sentenceHintButton').textContent = '隱藏提示';
+      renderSentenceDiff();
+      updateStats();
+    }
+  }
+
+  // 使用明確的 click 與 Enter 事件，避免部分瀏覽器未觸發表單 submit。
+  $('#sentenceConfirmButton').addEventListener('click', submitSentenceAnswer);
+  $('#sentenceInput').addEventListener('keydown', event => {
+    if (event.key === 'Enter') submitSentenceAnswer(event);
+  });
+  $('#sentenceForm').addEventListener('submit', submitSentenceAnswer);
+
+  function setupLevel6() {
+    level6Target = articleBank[Math.floor(Math.random() * articleBank.length)];
+    $('#articleInput').value = '';
+    $('#level6Notice').textContent = '可以使用 Backspace 修正錯字；完成整段文章即可過關。';
+    $('#level6Notice').className = 'notice';
     renderArticle();
     updateArticleMetrics();
     setTimeout(()=>$('#articleInput').focus({preventScroll:true}),100);
@@ -941,11 +1209,11 @@ h2{margin:9px 0 8px;font-size:clamp(27px,3vw,38px);letter-spacing:-.03em}
     const container = $('#articlePrompt');
     container.innerHTML = '';
 
-    for (let i=0;i<level4Target.length;i++) {
+    for (let i=0;i<level6Target.length;i++) {
       const span = document.createElement('span');
-      span.textContent = level4Target[i];
+      span.textContent = level6Target[i];
 
-      if (i < typed.length) span.className = typed[i] === level4Target[i] ? 'matched' : 'wrong-char';
+      if (i < typed.length) span.className = typed[i] === level6Target[i] ? 'matched' : 'wrong-char';
       else if (i === typed.length) span.className = 'current';
 
       container.appendChild(span);
@@ -956,26 +1224,26 @@ h2{margin:9px 0 8px;font-size:clamp(27px,3vw,38px);letter-spacing:-.03em}
     const typed = $('#articleInput').value;
     let matched = 0;
 
-    for (let i=0;i<Math.min(typed.length,level4Target.length);i++) {
-      if (typed[i] === level4Target[i]) matched++;
+    for (let i=0;i<Math.min(typed.length,level6Target.length);i++) {
+      if (typed[i] === level6Target[i]) matched++;
     }
 
     const denominator = Math.max(typed.length,1);
     const accuracy = typed.length ? Math.round(matched/denominator*100) : 100;
-    $('#articleProgress').textContent = `已輸入 ${typed.length} / ${level4Target.length} 個字元`;
+    $('#articleProgress').textContent = `已輸入 ${typed.length} / ${level6Target.length} 個字元`;
     $('#articleAccuracy').textContent = `即時正確率 ${accuracy}%`;
     renderArticle();
     updateStats();
   }
 
   $('#articleInput').addEventListener('input',()=>{
-    if (gameEnded || currentLevel !== 4) return;
+    if (gameEnded || currentLevel !== 6) return;
     updateArticleMetrics();
 
-    if ($('#articleInput').value === level4Target) {
-      correct = level4Target.length;
+    if ($('#articleInput').value === level6Target) {
+      correct = level6Target.length;
       playTone('win');
-      finishLevel(true,'🌌','深空任務完成！',`你成功輸入完整英文段落！本次打字速度約 ${Math.round((level4Target.length/5)/Math.max((Date.now()-clockStartedAt)/60000,1/60))} WPM。`);
+      finishLevel(true,'🌌','深空任務完成！',`你成功輸入完整英文段落！本次打字速度約 ${Math.round((level6Target.length/5)/Math.max((Date.now()-clockStartedAt)/60000,1/60))} WPM。`);
     }
   });
 
@@ -996,18 +1264,18 @@ h2{margin:9px 0 8px;font-size:clamp(27px,3vw,38px);letter-spacing:-.03em}
     $('#level1Notice').classList.remove('bad');
 
     if (success) {
-      if (!nextAction && currentLevel < 4) unlockLevel(currentLevel + 1);
+      if (!nextAction && currentLevel < 6) unlockLevel(currentLevel + 1);
       playTone('win');
 
       if (nextAction) {
         $('#resultPrimary').textContent = nextLabel || '繼續 →';
         $('#resultPrimary').onclick = nextAction;
-      } else if (currentLevel < 4) {
+      } else if (currentLevel < 6) {
         $('#resultPrimary').textContent = '前往下一關 →';
         $('#resultPrimary').onclick = () => startLevel(currentLevel+1);
       } else {
         $('#resultPrimary').textContent = '再玩一次 ↻';
-        $('#resultPrimary').onclick = () => startLevel(4);
+        $('#resultPrimary').onclick = () => startLevel(6);
       }
     } else {
       if (currentLevel === 1) {
@@ -1028,7 +1296,7 @@ h2{margin:9px 0 8px;font-size:clamp(27px,3vw,38px);letter-spacing:-.03em}
     if (gameView.classList.contains('hidden') || gameEnded) return;
 
     // 第三、四關正在文字輸入時，不能把字母攔截成遊戲按鍵。
-    if (currentLevel === 3 || currentLevel === 4) return;
+    if (currentLevel === 3 || currentLevel >= 3) return;
     if (event.ctrlKey || event.altKey || event.metaKey) return;
 
     if (currentLevel === 1) {
